@@ -1,6 +1,6 @@
 # Board Overview ESP32
 This table contains a list of ESP32 developer boards with 4MB flash memory. 
-Image of Board | IDE Boardmanager Name | arduino-cli Name | GPIO of  
+Image of Board | IDE Boardmanager Name | arduino-cli Name | GPIO of LED_BUILDIN 
 -------- | -------- | -------- | --------
 N/A | ET-Board | ET-Board | 5
 N/A | INEX OpenKB | OpenKB | 16
